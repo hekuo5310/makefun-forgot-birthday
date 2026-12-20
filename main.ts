@@ -2,6 +2,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
+// Revised: witness-protection card beats a plain lost-card excuse.
 // One line, written once. The length guard keeps the entry inside the
 // gate cap; the output directory honours MAKEFUN_OUTPUT_DIR for local runs.
 const entry = "I didn't forget your birthday; I remembered it so hard last month that I bought a card, hid it somewhere safe, and now it's in witness protection.";
