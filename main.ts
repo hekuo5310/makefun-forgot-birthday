@@ -8,6 +8,11 @@ const entry =
   "I didn't forget your birthday; I remembered it so hard last month " +
   "that I bought a card, hid it somewhere safe, and now it's in witness protection.";
 
+// Draft notes: denying forgetfulness works better than admitting
+// it, so the excuse over-remembers instead. Buying the card early
+// proves intent, hiding it somewhere safe creates the problem, and
+// witness protection gives the lost card an official-sounding fate
+// that nobody can argue with.
 // Gate cap for this bounty: 200 characters.
 const cap = 200;
 if ([...entry].length > cap) {
